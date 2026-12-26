@@ -1,20 +1,104 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Documentos legais — AgendaVids Local</title>
-  <style>
-    body{font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:10vh auto;padding:0 22px;color:#202124}
-    a{color:#145dcc} li{margin:.6rem 0}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgendaVids — Organize e prepare seus vídeos para o TikTok</title>
+<meta name="description" content="AgendaVids ajuda você a organizar vídeos e preparar publicações no TikTok em um só lugar.">
+<style>
+  :root{--fundo:#fbfaff;--texto:#17142b;--suave:#5b5775;--marca:#5b3df5;--cartao:#fff;--borda:#e6e2f5}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.6}
+  .area{max-width:960px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--borda);background:var(--cartao)}
+  header .area{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem;color:var(--texto);text-decoration:none}
+  nav a{margin-right:16px;color:var(--suave);text-decoration:none}
+  section{padding:56px 0}
+  h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:0 0 16px}
+  h2{margin:0 0 24px;font-size:1.7rem}
+  h3{margin:0 0 6px}
+  p{color:var(--suave);margin:0 0 16px}
+  .topo{text-align:center;padding:80px 0}
+  .botao{display:inline-block;background:var(--marca);color:#fff;padding:13px 26px;border-radius:10px;text-decoration:none;font-weight:600}
+  .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  .cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:14px;padding:22px}
+  .cartao p{margin:0}
+  li{margin-bottom:10px;color:var(--suave)}
+  footer{border-top:1px solid var(--borda);padding:28px 0;font-size:.95rem}
+  footer a,#contato a{color:var(--marca)}
+  footer a{margin-right:16px}
+</style>
 </head>
 <body>
-  <h1>AgendaVids Local</h1>
-  <p>Documentos legais do aplicativo.</p>
-  <ul>
-    <li><a href="termos.html">Termos de Serviço</a></li>
-    <li><a href="privacidade.html">Política de Privacidade</a></li>
-  </ul>
+
+<header>
+  <div class="area">
+    <a class="logo" href="#inicio">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="9" fill="#5b3df5"/>
+        <path d="M14 11l12 7-12 7z" fill="#fff"/>
+      </svg>
+      AgendaVids
+    </a>
+    <nav aria-label="Principal">
+      <a href="#inicio">Início</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="topo">
+    <div class="area">
+      <h1>Seus vídeos. Sua agenda.<br>Sua organização.</h1>
+      <p>O AgendaVids é um aplicativo para organizar vídeos e preparar suas publicações no TikTok em um só lugar, funcionando localmente no seu computador.</p>
+      <a class="botao" href="#recursos">Conheça o AgendaVids</a>
+    </div>
+  </section>
+
+  <section id="recursos">
+    <div class="area">
+      <h2>Recursos do aplicativo</h2>
+      <div class="grade">
+        <div class="cartao"><h3>Agendamento</h3><p>Organização de datas e horários.</p></div>
+        <div class="cartao"><h3>Vídeos</h3><p>Organização dos vídeos.</p></div>
+        <div class="cartao"><h3>Programação</h3><p>Preparação de publicações.</p></div>
+        <div class="cartao"><h3>Integração</h3><p>Conexão autorizada com o TikTok.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tiktok">
+    <div class="area">
+      <h2>Como funciona a integração com o TikTok</h2>
+      <ol>
+        <li>Você conecta sua conta pela autorização do TikTok.</li>
+        <li>Você escolhe o vídeo e define a legenda, a data, o horário e a privacidade.</li>
+        <li>Você confere tudo antes de publicar. O envio depende do computador ligado, da internet e das permissões e limites do TikTok.</li>
+        <li>Você pode revogar o acesso quando quiser, nas configurações da sua conta do TikTok.</li>
+      </ol>
+      <p>O AgendaVids é um projeto independente e não é afiliado, patrocinado ou endossado pelo TikTok.</p>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="area">
+      <h2>Contato</h2>
+      <p>Dúvidas, suporte ou pedidos sobre seus dados: <a href="mailto:ishiyuzo0907@gmail.com">ishiyuzo0907@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="area">
+    <a href="termos.html">Termos de Serviço</a>
+    <a href="privacidade.html">Política de Privacidade</a>
+    <p>© 2026 AgendaVids</p>
+  </div>
+</footer>
+
 </body>
 </html>
